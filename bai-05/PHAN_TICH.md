@@ -32,9 +32,9 @@ Phiên bản Python, máy đo: Python 3.10.16, Linux x86_64 (`benchmark((20000, 
 
 | n | insert(0) (ms) | Đọc từ cuối (ms) |
 |---|---|---|
-| 20.000 | `236.41` | `9.97` |
-| 40.000 | `905.35` | `27.93` |
-| 80.000 | `3802.22` | `50.46` |
+| 20000 | 121.79 | 1.21
+| 40000 | 481.81 | 3.35
+| 80000 | 2178.22 | 5.60
 
 - Khi `n` gấp đôi (`20.000 -> 40.000 -> 80.000`): bản dùng `insert(0)` tăng khoảng **3.8–4.2 lần** mỗi lần gấp đôi `n` (đúng tính chất bậc hai O(n^2)), trong khi bản đọc từ cuối + `append` chỉ tăng khoảng **1.8–2.8 lần** (tăng tuyến tính O(n)).
 
